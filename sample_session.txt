@@ -1,0 +1,34 @@
+Welcome to Student Support AI
+Type 'quit' to exit.
+
+Loading knowledge base and AI models, please wait...
+Loaded 20 knowledge base entries.
+
+You: I cannot access my account and this is terrible
+Sentiment: NEGATIVE (0.92)
+Recommended escalation: Contact human advisor.
+Answer: Visit the IT portal at it.concordia.ca and select Forgot Password. You will receive a reset link by email.
+
+You: Where is the registrar office?
+Sentiment: NEUTRAL (0.95)
+Answer: The registrar office is located in Building A room 210 on the second floor.
+
+You: How do I pay tuition?
+Sentiment: NEUTRAL (0.83)
+Answer: Tuition can be paid online through the finance portal using credit card or bank transfer.
+
+You: What are the library hours?
+Sentiment: NEUTRAL (0.95)
+Answer: The library is open from 8 AM to 10 PM Monday through Friday and 10 AM to 6 PM on weekends.
+
+You: I am extremely frustrated with tuition payment
+Sentiment: NEGATIVE (0.90)
+Recommended escalation: Contact human advisor.
+Answer: Tuition can be paid online through the finance portal using credit card or bank transfer.
+
+You: thanks this was helpful!
+Sentiment: POSITIVE (0.97)
+Answer: Your class schedule is available in the student portal under My Schedule.
+
+You: quit
+Goodbye!
