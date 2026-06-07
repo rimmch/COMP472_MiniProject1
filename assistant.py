@@ -129,7 +129,7 @@ class SupportAssistant:
 
     def should_escalate(self, label: str, score: float) -> bool:
         """Strongly negative sentiment triggers escalation to a human advisor."""
-        return label.upper() == "NEGATIVE" and score > self.NEGATIVE_CONFIDENCE_THRESHOLD
+        return label.upper() == "NEGATIVE" and score >= self.NEGATIVE_CONFIDENCE_THRESHOLD
 
     def respond(self, user_message: str) -> Response:
         """Full pipeline: sentiment + retrieval + escalation + history update."""
